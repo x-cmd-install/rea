@@ -1,0 +1,258 @@
+about:
+  description: "Reverse engineer anything with agents, from app behavior down to native binaries."
+  license: MIT
+  homepage: https://rea.tools
+  head: f6cd4c8
+  archived: false
+  latestVersion: "rea-agents-7.0.0"
+  latestRelease: "rea-agents-7.0.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T22:43:00Z
+timeline:
+  created: 2026-04-14
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-30
+  lastRelease: 2026-11-30
+  lastPrerelease: 
+popularity:
+  star: 487267
+  watcher: 1821
+  fork: 117946
+  release: 43
+  contributor: 490
+  pullRequest: 10937
+  issue: 4969
+language:
+  TypeScript: 80574631
+  JavaScript: 4246612
+  Python: 924685
+  Java: 913084
+  HTML: 911345
+  C++: 122650
+  Swift: 64853
+  CSS: 55462
+  C: 50178
+  Shell: 12892
+  Assembly: 11006
+  Linker Script: 9787
+  Go Template: 8305
+  C#: 5342
+  Objective-C: 3097
+  Go: 1372
+  Solidity: 470
+  Pascal: 313
+  Makefile: 250
+totalBytes: 87916334
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 4
+    mergedPR: 4671
+    openPR: 334
+    closedIssue: 944
+    openIssue: 144
+    commit: 5747
+  last60d:
+    since: 2026-10-03
+    release: 19
+    mergedPR: 7297
+    openPR: 564
+    closedIssue: 4100
+    openIssue: 600
+    commit: 11753
+  last90d:
+    since: 2026-09-03
+    release: 19
+    mergedPR: 7304
+    openPR: 564
+    closedIssue: 4115
+    openIssue: 601
+    commit: 12091
+  last180d:
+    since: 2026-06-05
+    release: 43
+    mergedPR: 7517
+    openPR: 564
+    closedIssue: 4361
+    openIssue: 608
+    commit: 12799
+  last360d:
+    since: 2025-12-07
+    release: 43
+    mergedPR: 7517
+    openPR: 564
+    closedIssue: 4361
+    openIssue: 608
+    commit: 12800
+  last720d:
+    since: 2024-12-12
+    release: 43
+    mergedPR: 7517
+    openPR: 564
+    closedIssue: 4361
+    openIssue: 608
+    commit: 11501
+total:
+  release: 43
+  mergedPR: 7518
+  openPR: 564
+  closedIssue: 4361
+  openIssue: 608
+  commit: 11501
+---
+path: /home/runner/.x-repo/github.com/morluto/rea
+collectedAt: 2026-12-02T22:43:40Z
+loc:
+  TypeScript:
+    code: 2190364
+    comments: 76364
+    blanks: 95795
+    files: 8031
+  Json:
+    code: 257640
+    comments: 0
+    blanks: 0
+    files: 353
+  JavaScript:
+    code: 120119
+    comments: 5433
+    blanks: 3420
+    files: 617
+  Python:
+    code: 21320
+    comments: 464
+    blanks: 2427
+    files: 102
+  Java:
+    code: 16462
+    comments: 748
+    blanks: 521
+    files: 57
+  Html:
+    code: 15521
+    comments: 993
+    blanks: 40
+    files: 24
+  Css:
+    code: 2824
+    comments: 6
+    blanks: 11
+    files: 1
+  Cpp:
+    code: 2104
+    comments: 142
+    blanks: 115
+    files: 10
+  Swift:
+    code: 1782
+    comments: 45
+    blanks: 80
+    files: 21
+  C:
+    code: 1281
+    comments: 148
+    blanks: 187
+    files: 41
+  Xml:
+    code: 984
+    comments: 13
+    blanks: 0
+    files: 12
+  Svg:
+    code: 773
+    comments: 0
+    blanks: 0
+    files: 19
+  AssemblyGAS:
+    code: 466
+    comments: 35
+    blanks: 12
+    files: 15
+  CppHeader:
+    code: 455
+    comments: 42
+    blanks: 62
+    files: 3
+  Sh:
+    code: 246
+    comments: 37
+    blanks: 24
+    files: 5
+  CSharp:
+    code: 120
+    comments: 2
+    blanks: 9
+    files: 2
+  ObjectiveC:
+    code: 96
+    comments: 1
+    blanks: 7
+    files: 3
+  Yaml:
+    code: 56
+    comments: 2
+    blanks: 3
+    files: 1
+  Go:
+    code: 40
+    comments: 4
+    blanks: 4
+    files: 1
+  Batch:
+    code: 39
+    comments: 0
+    blanks: 8
+    files: 3
+  MsBuild:
+    code: 29
+    comments: 0
+    blanks: 0
+    files: 2
+  Toml:
+    code: 27
+    comments: 4
+    blanks: 4
+    files: 1
+  WebAssembly:
+    code: 23
+    comments: 0
+    blanks: 0
+    files: 4
+  ForgeConfig:
+    code: 14
+    comments: 3
+    blanks: 0
+    files: 2
+  Pascal:
+    code: 11
+    comments: 2
+    blanks: 3
+    files: 1
+  Solidity:
+    code: 9
+    comments: 2
+    blanks: 1
+    files: 1
+  Makefile:
+    code: 8
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 58241
+    blanks: 11552
+    files: 256
+  Text:
+    code: 0
+    comments: 21090
+    blanks: 4003
+    files: 167
+total:
+  code: 2635998
+  comments: 163841
+  blanks: 118295
+  files: 9756
+---
+
+---
