@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 
 [![x-cmd/install — rea Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/rea.svg?lang=zh)](https://x-cmd.com/install/rea)
 
@@ -14,15 +14,15 @@ x install rea
 
 ## 代码洞察
 
-合计: **2,661,647** 行代码（覆盖前 5 种语言、共 **9270** 个文件）。
+合计: **2,669,706** 行代码（覆盖前 5 种语言、共 **9359** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 2,215,616 | 77,802 | 97,987 | 8163 |
-| Json | 257,231 | 0 | 0 | 357 |
-| JavaScript | 121,420 | 5,560 | 3,486 | 620 |
-| Python | 21,414 | 467 | 2,436 | 102 |
-| Html | 17,888 | 1,062 | 22 | 28 |
+| TypeScript | 2,222,304 | 78,478 | 98,753 | 8247 |
+| Json | 257,733 | 0 | 0 | 361 |
+| JavaScript | 121,671 | 5,603 | 3,498 | 621 |
+| Python | 21,426 | 469 | 2,440 | 102 |
+| Html | 18,394 | 1,059 | 25 | 28 |
 
 ## 源代码
 
@@ -33,26 +33,26 @@ x install rea
 ## 发布
 
 - **最新版本**: `rea-agents-7.0.0` (2026-11-30)
-- **最近提交**: 2026-12-05
+- **最近提交**: 2026-12-06
 
 ## 流行度
 
-- **Star**: 489,903 · **Fork**: 118,381 · **开放 issue**: 5,011 · **贡献者**: 491
+- **Star**: 490,782 · **Fork**: 118,528 · **开放 issue**: 5,021 · **贡献者**: 491
 
 ## 累计统计
 
-- **发布数**: 43 · **已合并 PR**: 8305 · **开放 PR**: 587 · **已关闭 issue**: 4376 · **开放 issue**: 635 · **提交数**: 12311
+- **发布数**: 43 · **已合并 PR**: 8684 · **开放 PR**: 615 · **已关闭 issue**: 4378 · **开放 issue**: 643 · **提交数**: 12690
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 4 | 5341 | 344 | 885 | 161 | 6580 |
-| last60d | 2026-10-06 | 15 | 7895 | 587 | 4039 | 624 | 12586 |
-| 90d | 2026-09-06 | 19 | 8091 | 587 | 4130 | 628 | 12924 |
-| last180d | 2026-06-08 | 43 | 8304 | 587 | 4376 | 635 | 13632 |
-| 360d | 2025-12-10 | 43 | 8304 | 587 | 4376 | 635 | 13633 |
-| last720d | 2024-12-15 | 43 | 8304 | 587 | 4376 | 635 | 12311 |
+| 30d | 2026-11-06 | 4 | 5658 | 363 | 866 | 166 | 5852 |
+| last60d | 2026-10-07 | 14 | 8099 | 615 | 4014 | 629 | 10913 |
+| 90d | 2026-09-07 | 19 | 8470 | 615 | 4132 | 636 | 13305 |
+| last180d | 2026-06-09 | 43 | 8683 | 615 | 4378 | 643 | 14014 |
+| 360d | 2025-12-11 | 43 | 8683 | 615 | 4378 | 643 | 14015 |
+| last720d | 2024-12-16 | 43 | 8683 | 615 | 4378 | 643 | 12690 |
 
 ## 改进这些数据
 
@@ -63,4 +63,4 @@ rea 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T09:25:07Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:28:03Z._
