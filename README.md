@@ -14,15 +14,15 @@ x install rea
 
 ## Code insight
 
-Total: **2,705,817** lines of code across **9592** files in the top 5 languages.
+Total: **2,760,190** lines of code across **9711** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 2,251,285 | 79,896 | 100,359 | 8446 |
-| Json | 257,838 | 0 | 0 | 364 |
-| JavaScript | 124,426 | 5,906 | 3,612 | 651 |
-| Python | 21,825 | 518 | 2,488 | 102 |
-| Html | 18,388 | 1,062 | 36 | 29 |
+| TypeScript | 2,302,430 | 82,023 | 102,684 | 8558 |
+| Json | 258,510 | 0 | 0 | 366 |
+| JavaScript | 126,080 | 6,056 | 3,670 | 656 |
+| Python | 21,952 | 538 | 2,497 | 102 |
+| Html | 18,389 | 1,062 | 36 | 29 |
 
 ## Source
 
@@ -33,26 +33,26 @@ Total: **2,705,817** lines of code across **9592** files in the top 5 languages.
 ## Release
 
 - **Latest**: `rea-agents-7.1.0` (2026-12-09)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 498,028 · **Forks**: 119,684 · **Open issues**: 5,094 · **Contributors**: 520
+- **Stars**: 499,217 · **Forks**: 119,873 · **Open issues**: 5,102 · **Contributors**: 548
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 10240 · **Open PRs**: 665 · **Closed issues**: 4460 · **Open issues**: 634 · **Commits**: 14280
+- **Releases**: 44 · **Merged PRs**: 10503 · **Open PRs**: 509 · **Closed issues**: 4492 · **Open issues**: 610 · **Commits**: 14543
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 4 | 6754 | 387 | 711 | 161 | 5832 |
-| last60d | 2026-10-14 | 9 | 8680 | 617 | 3232 | 396 | 11214 |
-| 90d | 2026-09-14 | 20 | 10025 | 665 | 4214 | 627 | 14989 |
-| last180d | 2026-06-16 | 44 | 10239 | 665 | 4460 | 634 | 15698 |
-| 360d | 2025-12-18 | 44 | 10239 | 665 | 4460 | 634 | 15699 |
-| last720d | 2024-12-23 | 44 | 10239 | 665 | 4460 | 634 | 14280 |
+| 30d | 2026-11-14 | 4 | 6860 | 254 | 708 | 142 | 6260 |
+| last60d | 2026-10-15 | 8 | 8804 | 438 | 3052 | 354 | 11643 |
+| 90d | 2026-09-15 | 20 | 10288 | 509 | 4246 | 603 | 15420 |
+| last180d | 2026-06-17 | 44 | 10502 | 509 | 4492 | 610 | 16129 |
+| 360d | 2025-12-19 | 44 | 10502 | 509 | 4492 | 610 | 16130 |
+| last720d | 2024-12-24 | 44 | 10502 | 509 | 4492 | 610 | 14543 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for rea lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:24:48Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:13:03Z._
