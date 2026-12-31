@@ -14,24 +14,24 @@ x install rea
 
 ## Code insight
 
-Total: **3,149,767** lines of code across **10675** files in the top 5 languages.
+Total: **3,153,964** lines of code across **10697** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 2,558,948 | 3,863 | 116,524 | 9371 |
+| TypeScript | 2,562,765 | 3,857 | 116,819 | 9389 |
 | Json | 350,109 | 0 | 0 | 390 |
-| JavaScript | 150,032 | 1,615 | 4,481 | 734 |
-| Python | 35,606 | 16 | 3,709 | 107 |
-| Java | 18,807 | 13 | 698 | 73 |
+| JavaScript | 150,298 | 1,614 | 4,494 | 737 |
+| Python | 35,607 | 16 | 3,709 | 107 |
+| Java | 18,828 | 13 | 702 | 74 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.8 / 10**
+Overall score: **8.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 8/30 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 - **Signed-Releases** (-1/10) — no releases found
 
 ## Source
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 516,171 · **Forks**: 122,101 · **Open issues**: 5,393 · **Contributors**: 616
+- **Stars**: 517,612 · **Forks**: 122,313 · **Open issues**: 5,405 · **Contributors**: 618
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 16537 · **Open PRs**: 589 · **Closed issues**: 4906 · **Open issues**: 487 · **Commits**: 20811
+- **Releases**: 45 · **Merged PRs**: 16731 · **Open PRs**: 604 · **Closed issues**: 4919 · **Open issues**: 486 · **Commits**: 21005
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 9452 | 335 | 354 | 114 | 11205 |
-| last60d | 2026-10-31 | 6 | 13771 | 464 | 1397 | 221 | 17410 |
-| 90d | 2026-10-01 | 21 | 16316 | 589 | 4646 | 481 | 23496 |
-| last180d | 2026-07-03 | 45 | 16534 | 589 | 4906 | 487 | 24283 |
-| 360d | 2026-01-04 | 45 | 16534 | 589 | 4906 | 487 | 24284 |
-| last720d | 2025-01-09 | 45 | 16534 | 589 | 4906 | 487 | 20811 |
+| 30d | 2026-12-01 | 2 | 9413 | 348 | 336 | 109 | 11459 |
+| last60d | 2026-11-01 | 6 | 13886 | 473 | 1346 | 203 | 17665 |
+| 90d | 2026-10-02 | 21 | 16510 | 604 | 4655 | 480 | 23751 |
+| last180d | 2026-07-04 | 45 | 16728 | 604 | 4919 | 486 | 24538 |
+| 360d | 2026-01-05 | 45 | 16728 | 604 | 4919 | 486 | 24539 |
+| last720d | 2025-01-10 | 45 | 16728 | 604 | 4919 | 486 | 21005 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rea lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:37:42Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:35:06Z._
