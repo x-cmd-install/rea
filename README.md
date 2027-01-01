@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 517,612 · **Forks**: 122,313 · **Open issues**: 5,405 · **Contributors**: 618
+- **Stars**: 518,624 · **Forks**: 122,447 · **Open issues**: 5,409 · **Contributors**: 618
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 16731 · **Open PRs**: 604 · **Closed issues**: 4919 · **Open issues**: 486 · **Commits**: 21005
+- **Releases**: 45 · **Merged PRs**: 16731 · **Open PRs**: 612 · **Closed issues**: 4919 · **Open issues**: 490 · **Commits**: 21005
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 9413 | 348 | 336 | 109 | 11459 |
-| last60d | 2026-11-01 | 6 | 13886 | 473 | 1346 | 203 | 17665 |
-| 90d | 2026-10-02 | 21 | 16510 | 604 | 4655 | 480 | 23751 |
-| last180d | 2026-07-04 | 45 | 16728 | 604 | 4919 | 486 | 24538 |
-| 360d | 2026-01-05 | 45 | 16728 | 604 | 4919 | 486 | 24539 |
-| last720d | 2025-01-10 | 45 | 16728 | 604 | 4919 | 486 | 21005 |
+| 30d | 2026-12-02 | 2 | 9050 | 346 | 328 | 112 | 11459 |
+| last60d | 2026-11-02 | 6 | 13847 | 478 | 1326 | 201 | 17665 |
+| 90d | 2026-10-03 | 21 | 16508 | 612 | 4655 | 484 | 23751 |
+| last180d | 2026-07-05 | 45 | 16728 | 612 | 4919 | 490 | 24538 |
+| 360d | 2026-01-06 | 45 | 16728 | 612 | 4919 | 490 | 24539 |
+| last720d | 2025-01-11 | 45 | 16728 | 612 | 4919 | 490 | 21005 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rea lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:35:06Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:57:47Z._
