@@ -31,8 +31,8 @@ Overall score: **8.1 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 - **Signed-Releases** (-1/10) — no releases found
+- **Vulnerabilities** (0/10) — 26 existing vulnerabilities detected
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 518,624 · **Forks**: 122,447 · **Open issues**: 5,409 · **Contributors**: 618
+- **Stars**: 519,847 · **Forks**: 122,599 · **Open issues**: 5,417 · **Contributors**: 618
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 16731 · **Open PRs**: 612 · **Closed issues**: 4919 · **Open issues**: 490 · **Commits**: 21005
+- **Releases**: 45 · **Merged PRs**: 16731 · **Open PRs**: 637 · **Closed issues**: 4919 · **Open issues**: 498 · **Commits**: 21005
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 9050 | 346 | 328 | 112 | 11459 |
-| last60d | 2026-11-02 | 6 | 13847 | 478 | 1326 | 201 | 17665 |
-| 90d | 2026-10-03 | 21 | 16508 | 612 | 4655 | 484 | 23751 |
-| last180d | 2026-07-05 | 45 | 16728 | 612 | 4919 | 490 | 24538 |
-| 360d | 2026-01-06 | 45 | 16728 | 612 | 4919 | 490 | 24539 |
-| last720d | 2025-01-11 | 45 | 16728 | 612 | 4919 | 490 | 21005 |
+| 30d | 2026-12-03 | 2 | 8720 | 362 | 320 | 109 | 11459 |
+| last60d | 2026-11-03 | 6 | 13797 | 497 | 1296 | 203 | 17665 |
+| 90d | 2026-10-04 | 19 | 16505 | 637 | 4654 | 492 | 23751 |
+| last180d | 2026-07-06 | 45 | 16728 | 637 | 4919 | 498 | 24538 |
+| 360d | 2026-01-07 | 45 | 16728 | 637 | 4919 | 498 | 24539 |
+| last720d | 2025-01-12 | 45 | 16728 | 637 | 4919 | 498 | 21005 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rea lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:57:47Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:21:58Z._
